@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# NetBeans user-specific files
+nbproject/private/
+nb-configuration.xml
+
+# OS files
+.DS_Store
+Thumbs.db
